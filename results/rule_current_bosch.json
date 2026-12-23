@@ -1,0 +1,42 @@
+{
+ "1": {
+  "detected": 1.0,
+  "fail": 1.0,
+  "support": 0.0,
+  "med_detected": 36.0,
+  "med_fail": 44.0,
+  "med_support": null,
+  "med_support_all": 1000000.0,
+  "gap": 1.266349506383631
+ },
+ "1,10": {
+  "detected": 0.127,
+  "fail": 0.0,
+  "support": 0.637,
+  "med_detected": 454.0,
+  "med_fail": null,
+  "med_support": 366.0,
+  "med_support_all": 486.0,
+  "gap": 0.07378464164026521
+ },
+ "1,5,10": {
+  "detected": 0.31,
+  "fail": 0.0,
+  "support": 0.239,
+  "med_detected": 432.5,
+  "med_fail": null,
+  "med_support": 396.0,
+  "med_support_all": 1000000.0,
+  "gap": 0.11096820753794145
+ },
+ "3,6,8": {
+  "detected": 0.0,
+  "fail": 0.0,
+  "support": 0.999,
+  "med_detected": null,
+  "med_fail": null,
+  "med_support": 176.0,
+  "med_support_all": 176.0,
+  "gap": -0.04111838460965378
+ }
+}

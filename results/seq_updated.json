@@ -1,0 +1,62 @@
+{
+ "constant random tau 0": {
+  "false_fail": 0.001,
+  "false_support": 0.01
+ },
+ "constant random tau 0.3": {
+  "false_fail": 0.0,
+  "false_support": 0.008
+ },
+ "constant random tau 0.8": {
+  "false_fail": 0.0,
+  "false_support": 0.007
+ },
+ "ageing x2 random tau 0": {
+  "false_fail": 0.002,
+  "false_support": 0.006
+ },
+ "ageing x2 random tau 0.3": {
+  "false_fail": 0.002,
+  "false_support": 0.007
+ },
+ "ageing x2 random tau 0.8": {
+  "false_fail": 0.0,
+  "false_support": 0.006
+ },
+ "updates +-30% random tau 0": {
+  "false_fail": 0.003,
+  "false_support": 0.003
+ },
+ "updates +-30% random tau 0.3": {
+  "false_fail": 0.0,
+  "false_support": 0.005
+ },
+ "updates +-30% random tau 0.8": {
+  "false_fail": 0.0,
+  "false_support": 0.007
+ },
+ "constant balanced tau 0": {
+  "false_fail": 0.0,
+  "false_support": 0.007
+ },
+ "constant balanced tau 0.3": {
+  "false_fail": 0.0,
+  "false_support": 0.009
+ },
+ "constant balanced tau 0.8": {
+  "false_fail": 0.0,
+  "false_support": 0.007
+ },
+ "ageing x2 balanced tau 0": {
+  "false_fail": 0.0,
+  "false_support": 0.007
+ },
+ "ageing x2 balanced tau 0.3": {
+  "false_fail": 0.002,
+  "false_support": 0.008
+ },
+ "ageing x2 balanced tau 0.8": {
+  "false_fail": 0.0,
+  "false_support": 0.004
+ }
+}

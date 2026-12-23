@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the data sets listed in README.md."
+title: "Blind wafers: a slot-swap audit of virtual metrology accuracy on unmeasured slots (code and results)"
+version: 1.1.0
+date-released: 2026-12-22
+license: MIT
+authors:
+  - family-names: Surahman
+    given-names: Dedi
+  - family-names: Hsieh
+    given-names: Yu-Ming
+references:
+  - type: article
+    title: "Wafer map failure pattern recognition and similarity ranking for large-scale data sets"
+    authors: [{family-names: Wu, given-names: Ming-Ju}, {family-names: Jang, given-names: Jyh-Shing R.}, {family-names: Chen, given-names: Jui-Long}]
+    journal: "IEEE Transactions on Semiconductor Manufacturing"
+    volume: 28
+    issue: 1
+    year: 2015
+  - type: dataset
+    title: "Advanced process control and statistical process control data for thickness prediction of AlCu and WTi metal layer in semiconductor manufacturing"
+    authors: [{family-names: Mević, given-names: Amina}, {family-names: Laber, given-names: Andreas}, {family-names: Krivic, given-names: Senka}]
+    doi: 10.5281/zenodo.23442538
+    year: 2026
+  - type: dataset
+    title: "Equipment Sensor Data from Semiconductor Frontend Production"
+    authors: [{family-names: Pleschberger, given-names: Martin}, {family-names: Zernig, given-names: Anja}, {family-names: Kaestner, given-names: Andre}]
+    doi: 10.5281/zenodo.4282611
+    year: 2020

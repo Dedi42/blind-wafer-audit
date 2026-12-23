@@ -1,0 +1,128 @@
+{
+ "1": {
+  "true": 0.6276687200853281,
+  "estimators": {
+   "Reported error": {
+    "mean": 0.26011666999729854,
+    "abs_err": 0.3675520500880296,
+    "bias_pct": -58.558286931689516
+   },
+   "Distance reliability (GSI/RI)": {
+    "mean": 0.18072039435640344,
+    "abs_err": 0.44694832572892473,
+    "bias_pct": -71.20767873666932
+   },
+   "Importance weighting": {
+    "mean": 0.27434245336122487,
+    "abs_err": 0.3533262667241033,
+    "bias_pct": -56.29183921672415
+   },
+   "Uncertainty sampling": {
+    "mean": 0.7865692790817178,
+    "abs_err": 0.15890055899638966,
+    "bias_pct": 25.31599136799234
+   },
+   "Random audit": {
+    "mean": 0.5773553038024586,
+    "abs_err": 0.089465341138914,
+    "bias_pct": -8.01591901473595
+   },
+   "Balanced audit (ours)": {
+    "mean": 0.5878601269212305,
+    "abs_err": 0.06242114381270559,
+    "bias_pct": -6.3422936160791865
+   }
+  },
+  "blind_after": {
+   "Fixed plan only": 0.6276687200853281,
+   "+ fixed slot 5": 0.31339839558873644,
+   "Uncertainty sampling": 0.26367060199830794,
+   "Random audit": 0.2157447864936065,
+   "Balanced audit (ours)": 0.20637273622096428
+  }
+ },
+ "1,10": {
+  "true": 0.2801724229314188,
+  "estimators": {
+   "Reported error": {
+    "mean": 0.2592827070055057,
+    "abs_err": 0.0208897159259131,
+    "bias_pct": -7.456021441134675
+   },
+   "Distance reliability (GSI/RI)": {
+    "mean": 0.26057892239137176,
+    "abs_err": 0.01959350054004705,
+    "bias_pct": -6.993372272346443
+   },
+   "Importance weighting": {
+    "mean": 0.2614498197527703,
+    "abs_err": 0.01872260317864849,
+    "bias_pct": -6.682528916570584
+   },
+   "Uncertainty sampling": {
+    "mean": 0.41656563550800174,
+    "abs_err": 0.13639321257658293,
+    "bias_pct": 48.681883516412164
+   },
+   "Random audit": {
+    "mean": 0.29779777079859604,
+    "abs_err": 0.04367913897876099,
+    "bias_pct": 6.2908931874039675
+   },
+   "Balanced audit (ours)": {
+    "mean": 0.3023552402839239,
+    "abs_err": 0.0444078926551588,
+    "bias_pct": 7.91755916603365
+   }
+  },
+  "blind_after": {
+   "Fixed plan only": 0.2801724229314188,
+   "+ fixed slot 5": 0.21405447294096944,
+   "Uncertainty sampling": 0.2340504505714693,
+   "Random audit": 0.17814780061051919,
+   "Balanced audit (ours)": 0.18245018035707278
+  }
+ },
+ "1,5,10": {
+  "true": 0.21405447294096944,
+  "estimators": {
+   "Reported error": {
+    "mean": 0.1883028328634619,
+    "abs_err": 0.025751640077507548,
+    "bias_pct": -12.030414372424335
+   },
+   "Distance reliability (GSI/RI)": {
+    "mean": 0.17980042992028428,
+    "abs_err": 0.03425404302068516,
+    "bias_pct": -16.002488782437887
+   },
+   "Importance weighting": {
+    "mean": 0.175458901749115,
+    "abs_err": 0.038595571191854444,
+    "bias_pct": -18.030723984215957
+   },
+   "Uncertainty sampling": {
+    "mean": 0.3187858970490268,
+    "abs_err": 0.10473142410805739,
+    "bias_pct": 48.927463495210176
+   },
+   "Random audit": {
+    "mean": 0.21071302943544543,
+    "abs_err": 0.03601374563268504,
+    "bias_pct": -1.5610248455053322
+   },
+   "Balanced audit (ours)": {
+    "mean": 0.2206668840357449,
+    "abs_err": 0.04051796272732659,
+    "bias_pct": 3.089125400616588
+   }
+  },
+  "blind_after": {
+   "Fixed plan only": 0.21405447294096944,
+   "+ fixed slot 3": 0.14056116368653615,
+   "Uncertainty sampling": 0.22676948899349975,
+   "Random audit": 0.16587128108017515,
+   "Balanced audit (ours)": 0.16996089010647805
+  }
+ }
+}
